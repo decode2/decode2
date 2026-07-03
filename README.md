@@ -21,6 +21,9 @@ I have 6+ years of experience building automation and quality systems across int
 
 ## Selected projects
 
+### [Splice Shell](https://github.com/decode2/splice-shell)
+Windows-first terminal for AI-assisted development workflows, focused on fluid image paste into interactive AI CLIs, terminal UX, Rust/Tauri architecture, and developer productivity tooling.
+
 ### [TaskManagerApp](https://github.com/decode2/TaskManagerApp)
 Full-stack task management app with React, TypeScript, ASP.NET Core, Entity Framework Core, JWT authentication, calendar UI, and integration tests.
 
