@@ -21,15 +21,19 @@ I have worked in IT since 2018 across international, English-speaking teams. I c
 ## Selected projects
 
 ### [Splice Shell](https://github.com/decode2/splice-shell)
+
 Windows-first terminal for interactive AI CLIs. Built with Rust, Tauri, React, Windows ConPTY, and xterm.js, with native image-paste workflows and automated releases.
 
 ### [TaskManagerApp](https://github.com/decode2/TaskManagerApp)
+
 Full-stack task management app with React, TypeScript, ASP.NET Core, Entity Framework Core, JWT authentication, calendar UI, and integration tests.
 
-### [gentle-ai contributor](https://github.com/Gentleman-Programming/gentle-ai)
-Open-source contributor working on agent workflows, skill orchestration, memory protocols, and software delivery tooling.
+### [gentle-ai maintainer](https://github.com/Gentleman-Programming/gentle-ai)
+
+Maintainer of Gentle AI at Gentleman Programming, contributing to issue triage, labeling, project maintenance, and AI-assisted developer tooling.
 
 ### [PIU Games / Zombie Survival](https://github.com/decode2/Zombie-Survival)
+
 Full-stack multiplayer platform and open-source game systems work. Built and maintained backend databases, APIs, server infrastructure, game logic, operational tooling, and user-facing systems for a community with 20k+ active users.
 
 ## Current direction
