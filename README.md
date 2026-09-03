@@ -1,24 +1,35 @@
 # Matías Del Hoyo
 
-**Software Engineer / SDET** building full-stack products, automation platforms, and AI-assisted developer tooling.
+**Software Engineer and open-source maintainer** building developer tooling, AI-assisted workflows, and reliability-focused systems.
 
-I have worked in IT since 2018 across international, English-speaking teams. I combine hands-on software development with API and UI automation, CI/CD quality practices, technical leadership, and open-source collaboration.
+At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) and [gentle-pi](https://github.com/Gentleman-Programming/gentle-pi), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
+
+My SDET background gives me a strong foundation in testability, CI/CD, observability, failure analysis, and production reliability. I apply that experience to building maintainable software and developer platforms—not only testing them.
 
 ## What I work on
 
-- **Software engineering:** desktop and web applications, REST APIs, database-backed systems, and maintainable architecture.
-- **Quality engineering:** API and UI automation, regression strategy, reusable frameworks, and CI/CD quality practices.
-- **AI-assisted engineering:** developer tools, agent workflows, and human-directed automation.
-- **Technical leadership:** mentoring, interviewing, training, code review, and automation practice standardization.
+- **Developer tooling and open source:** CLI/TUI workflows, agent orchestration, cross-platform behavior, and developer experience.
+- **Software engineering and architecture:** desktop and web applications, REST APIs, database-backed systems, and maintainable system design.
+- **Reliability engineering:** automated testing, CI/CD, observability, filesystem safety, concurrency, and failure-mode analysis.
+- **Technical leadership:** mentoring, interviewing, training, code review, and engineering-practice standardization.
 
 ## Core stack
 
-**Languages:** TypeScript, JavaScript, Java, C#, Groovy, Ruby, SQL  
-**Automation:** Playwright, Cypress, Selenium, Jest, Postman, ReadyAPI, API automation, UI automation  
-**Backend / Cloud / DevOps:** REST APIs, Spring Boot, ASP.NET Core, Entity Framework Core, MySQL, AWS, Azure, Docker, OpenShift, GitHub Actions, CI/CD  
-**AI / Tooling:** Agent workflows, developer productivity tooling, prompt/workflow automation, gentle-ai
+**Languages:** Go, TypeScript, JavaScript, Rust, C#, Java, SQL  
+**Architecture / Platform:** REST APIs, CLI/TUI systems, full-stack applications, ASP.NET Core, Spring Boot, Entity Framework Core, MySQL  
+**Developer Tooling / AI:** Agent workflows, AI-assisted development, cross-platform tooling, Tauri, React, xterm.js  
+**Reliability / Delivery:** Automated testing, Playwright, Cypress, Selenium, Jest, GitHub Actions, Docker, AWS, Azure, OpenShift, CI/CD
 
-## Selected projects
+## Selected work
+
+### [Gentle AI ecosystem](https://github.com/Gentleman-Programming)
+
+Open-source developer and maintainer contributing to product features, CLI/TUI workflows, agent orchestration, cross-platform behavior, filesystem safety, testing, code review, and delivery reliability.
+
+Recent contributions include:
+
+- [gentle-ai: serialize cooldown state persistence](https://github.com/Gentleman-Programming/gentle-ai/pull/4083) — Go concurrency, state coordination, and regression tests.
+- [gentle-pi: validate spaced writer surfaces](https://github.com/Gentleman-Programming/gentle-pi/pull/547) — TypeScript orchestration safeguards and automated tests.
 
 ### [Splice Shell](https://github.com/decode2/splice-shell)
 
@@ -28,17 +39,13 @@ Windows-first terminal for interactive AI CLIs. Built with Rust, Tauri, React, W
 
 Full-stack task management app with React, TypeScript, ASP.NET Core, Entity Framework Core, JWT authentication, calendar UI, and integration tests.
 
-### [gentle-ai maintainer](https://github.com/Gentleman-Programming/gentle-ai)
-
-Maintainer of Gentle AI at Gentleman Programming, contributing to issue triage, labeling, project maintenance, and AI-assisted developer tooling.
-
 ### [PIU Games / Zombie Survival](https://github.com/decode2/Zombie-Survival)
 
 Full-stack multiplayer platform and open-source game systems work. Built and maintained backend databases, APIs, server infrastructure, game logic, operational tooling, and user-facing systems for a community with 20k+ active users.
 
 ## Current direction
 
-I am interested in international remote opportunities as a **Software Engineer**, **SDET**, **Full-Stack Automation Engineer**, **Automation Lead**, or **AI-assisted Developer Tooling contributor**.
+I am interested in international remote opportunities as a **Software Engineer**, **Backend/Platform Engineer**, or **Developer Tooling Engineer**, with a long-term focus on software architecture.
 
 - LinkedIn: [matias-del-hoyo-b521aa184](https://www.linkedin.com/in/matias-del-hoyo-b521aa184/)
 - GitHub: [decode2](https://github.com/decode2)
