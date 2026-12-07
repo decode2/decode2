@@ -4,7 +4,7 @@
 
 **Portfolio:** [matiasdelhoyo.dev](https://matiasdelhoyo.dev): my work, projects and CV.
 
-At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) and [gentle-pi](https://github.com/Gentleman-Programming/gentle-pi), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
+At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai), [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) and [gentle-pi](https://github.com/Gentleman-Programming/gentle-pi), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
 
 My SDET background gives me a strong foundation in testability, CI/CD, observability, failure analysis, and production reliability. I apply that experience to building maintainable software and developer platforms—not only testing them.
 
@@ -55,7 +55,7 @@ Full-stack multiplayer platform and open-source game systems work. Built and mai
 
 ## Current direction
 
-I am interested in international remote opportunities as a **Software Engineer**, **Backend/Platform Engineer**, or **Developer Tooling Engineer**, with a long-term focus on software architecture.
+I am interested in international remote opportunities as an **AI Engineer**, **Software Engineer**, **Backend/Platform Engineer**, or **Developer Tooling Engineer**, with a long-term focus on software architecture.
 
 - Portfolio: [matiasdelhoyo.dev](https://matiasdelhoyo.dev)
 - LinkedIn: [matias-del-hoyo-b521aa184](https://www.linkedin.com/in/matias-del-hoyo-b521aa184/)
