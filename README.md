@@ -1,6 +1,6 @@
 # Matías Del Hoyo
 
-**Software Engineer and open-source maintainer** building developer tooling, AI-assisted workflows, and reliability-focused systems.
+**AI Engineer and open-source maintainer** building developer tooling, AI agent workflows, and reliability-focused systems.
 
 **Portfolio:** [matiasdelhoyo.dev](https://matiasdelhoyo.dev): my work, projects and CV.
 
@@ -32,6 +32,14 @@ Recent contributions include:
 
 - [gentle-ai: serialize cooldown state persistence](https://github.com/Gentleman-Programming/gentle-ai/pull/4083) — Go concurrency, state coordination, and regression tests.
 - [gentle-pi: validate spaced writer surfaces](https://github.com/Gentleman-Programming/gentle-pi/pull/547) — TypeScript orchestration safeguards and automated tests.
+
+### [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell)
+
+Core contributor to the Pi-native workspace for AI-assisted development: agent lifecycle and cancellation, persisted sessions, inter-agent queries and handoffs over Unix sockets and Windows named pipes, and model-provider integration.
+
+### [Vetácora](https://vetacora.com)
+
+Founder and solo developer. A document-intelligence product for veterinary clinics, live in production (Next.js, TypeScript, PostgreSQL): it reads lab PDFs, proposes each value with its evidence, and nothing is saved until a vet confirms it. On a golden set of 39 real lab reports across 16 report types, all 648 hand-verified values were extracted exactly (June 2026 eval).
 
 ### [Splice Shell](https://github.com/decode2/splice-shell)
 
