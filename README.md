@@ -32,8 +32,10 @@ Agent workflows, memory and review tooling, plus the products that put them to w
 
 ### Recent contributions
 
-- [gentle-ai #4083](https://github.com/Gentleman-Programming/gentle-ai/pull/4083): serialize cooldown state persistence (Go concurrency, regression tests)
-- [gentle-shell #547](https://github.com/Gentleman-Programming/gentle-shell/pull/547): validate spaced writer surfaces (orchestration safeguards)
+- [gentle-ai #6351](https://github.com/Gentleman-Programming/gentle-ai/pull/6351): carry home, config and state across install updates (installer data safety, cross-platform)
+- [gentle-ai #6352](https://github.com/Gentleman-Programming/gentle-ai/pull/6352): make session limits a user setting on Linux and Windows
+- [gentle-shell #3702](https://github.com/Gentleman-Programming/gentle-shell/pull/3702): sync the model catalog with provider docs
+- [gentle-shell-gpui #458](https://github.com/Gentleman-Programming/gentle-shell-gpui/pull/458): translate Configuration, notices and hydration (desktop app i18n)
 
 <details>
 <summary><b>Earlier work</b></summary>
