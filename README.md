@@ -4,7 +4,7 @@
 
 **Portfolio:** [matiasdelhoyo.dev](https://matiasdelhoyo.dev): my work, projects and CV.
 
-At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai), [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) and [gentle-pi](https://github.com/Gentleman-Programming/gentle-pi), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
+At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) and [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) (the `gentle-pi` package) and its desktop version [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
 
 My SDET background gives me a strong foundation in testability, CI/CD, observability, failure analysis, and production reliability. I apply that experience to building maintainable software and developer platforms—not only testing them.
 
@@ -31,11 +31,11 @@ Open-source developer and maintainer contributing to product features, CLI/TUI w
 Recent contributions include:
 
 - [gentle-ai: serialize cooldown state persistence](https://github.com/Gentleman-Programming/gentle-ai/pull/4083) — Go concurrency, state coordination, and regression tests.
-- [gentle-pi: validate spaced writer surfaces](https://github.com/Gentleman-Programming/gentle-pi/pull/547) — TypeScript orchestration safeguards and automated tests.
+- [gentle-shell: validate spaced writer surfaces](https://github.com/Gentleman-Programming/gentle-shell/pull/547) — TypeScript orchestration safeguards and automated tests.
 
 ### [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell)
 
-Core contributor to the Pi-native workspace for AI-assisted development: agent lifecycle and cancellation, persisted sessions, inter-agent queries and handoffs over Unix sockets and Windows named pipes, and model-provider integration.
+Core contributor to the Pi-native workspace for AI-assisted development: agent lifecycle and cancellation, persisted sessions, inter-agent queries and handoffs over Unix sockets and Windows named pipes, and model-provider integration. Published on npm as `gentle-pi`, with a native desktop version, [Gentle Shell GPUI](https://github.com/Gentleman-Programming/gentle-shell-gpui), built in Rust with GPUI.
 
 ### [Vetácora](https://vetacora.com)
 
