@@ -12,7 +12,6 @@ SDET background: tests, evidence and failure modes come first.
 
 <a href="https://matiasdelhoyo.dev"><img src="https://img.shields.io/badge/Portfolio-matiasdelhoyo.dev-6FE3D6?style=for-the-badge&logoColor=05090B" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/matias-del-hoyo-b521aa184/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://matiasdelhoyo.dev/assets/cv/MatiasDelHoyo_CV_2026_EN.pdf"><img src="https://img.shields.io/badge/CV-PDF-2ea44f?style=for-the-badge" alt="CV" /></a>
 
 </div>
 
