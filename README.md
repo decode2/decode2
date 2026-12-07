@@ -1,62 +1,72 @@
-# Matías Del Hoyo
+<div align="center">
 
-**AI Engineer and open-source maintainer** building developer tooling, AI agent workflows, and reliability-focused systems.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6FE3D6&center=true&vCenter=true&width=560&lines=Mat%C3%ADas+Del+Hoyo;AI+Engineer+%C2%B7+Open-source+maintainer" alt="Matías Del Hoyo, AI Engineer and open-source maintainer" />
 
-**Portfolio:** [matiasdelhoyo.dev](https://matiasdelhoyo.dev): my work, projects and CV.
+**AI Engineer · Maintainer of [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai) · Founder of [Vetácora](https://vetacora.com)**
 
-At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai), [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) (published as the `gentle-pi` package) and its desktop version [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
+I build the tooling that makes AI agents safe to trust with real work.
+<br/>
+SDET background: tests, evidence and failure modes come first.
 
-My SDET background gives me a strong foundation in testability, CI/CD, observability, failure analysis, and production reliability. I apply that experience to building maintainable software and developer platforms—not only testing them.
+<br/>
 
-## What I work on
+<a href="https://matiasdelhoyo.dev"><img src="https://img.shields.io/badge/Portfolio-matiasdelhoyo.dev-6FE3D6?style=for-the-badge&logoColor=05090B" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/matias-del-hoyo-b521aa184/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://matiasdelhoyo.dev/assets/cv/MatiasDelHoyo_CV_2026_EN.pdf"><img src="https://img.shields.io/badge/CV-PDF-2ea44f?style=for-the-badge" alt="CV" /></a>
 
-- **Developer tooling and open source:** CLI/TUI workflows, agent orchestration, cross-platform behavior, and developer experience.
-- **Software engineering and architecture:** desktop and web applications, REST APIs, database-backed systems, and maintainable system design.
-- **Reliability engineering:** automated testing, CI/CD, observability, filesystem safety, concurrency, and failure-mode analysis.
-- **Technical leadership:** mentoring, interviewing, training, code review, and engineering-practice standardization.
+</div>
 
-## Core stack
+---
 
-**Languages:** Go, TypeScript, JavaScript, Rust, C#, Java, SQL  
-**Architecture / Platform:** REST APIs, CLI/TUI systems, full-stack applications, ASP.NET Core, Spring Boot, Entity Framework Core, MySQL  
-**Developer Tooling / AI:** Agent workflows, AI-assisted development, cross-platform tooling, Tauri, React, xterm.js  
-**Reliability / Delivery:** Automated testing, Playwright, Cypress, Selenium, Jest, GitHub Actions, Docker, AWS, Azure, OpenShift, CI/CD
+### What I'm building
 
-## Selected work
+Agent workflows, memory and review tooling, plus the products that put them to work.
 
-### [Gentle AI ecosystem](https://github.com/Gentleman-Programming)
+| | Project | What it is | |
+|---|---|---|---|
+| ⚙️ | **[Gentle AI](https://github.com/Gentleman-Programming/gentle-ai)** | One CLI that sets up the full AI agent ecosystem. I'm a maintainer. | ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/gentle-ai?style=flat-square&label=%E2%AD%90) |
+| 🐚 | **[Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell)** | Terminal coding agent, published on npm as `gentle-pi`. Agent lifecycle, sessions and inter-agent handoffs. | ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/gentle-shell?style=flat-square&label=%E2%AD%90) |
+| 🖥️ | **[Gentle Shell GPUI](https://github.com/Gentleman-Programming/gentle-shell-gpui)** | Native desktop version in Rust with GPUI. I wrote its session adapter. | ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/gentle-shell-gpui?style=flat-square&label=%E2%AD%90) |
+| 🧠 | **[Engram](https://github.com/Gentleman-Programming/engram)** | Persistent memory for AI agents. Maintainer responsibilities. | ![Stars](https://img.shields.io/github/stars/Gentleman-Programming/engram?style=flat-square&label=%E2%AD%90) |
+| 🐾 | **[Vetácora](https://vetacora.com)** | Reads veterinary lab PDFs and proposes each value with its evidence; nothing is saved until a vet confirms. 648/648 values exact on 39 real reports. | ![Live](https://img.shields.io/badge/live-production-2ea44f?style=flat-square) |
+| 🪟 | **[Splice Shell](https://github.com/decode2/splice-shell)** | Windows-first terminal for AI CLIs. Rust, Tauri, ConPTY, xterm.js. | ![Rust](https://img.shields.io/badge/Rust-Tauri-orange?style=flat-square&logo=rust) |
 
-Open-source developer and maintainer contributing to product features, CLI/TUI workflows, agent orchestration, cross-platform behavior, filesystem safety, testing, code review, and delivery reliability.
+### Recent contributions
 
-Recent contributions include:
+- [gentle-ai #4083](https://github.com/Gentleman-Programming/gentle-ai/pull/4083): serialize cooldown state persistence (Go concurrency, regression tests)
+- [gentle-shell #547](https://github.com/Gentleman-Programming/gentle-shell/pull/547): validate spaced writer surfaces (orchestration safeguards)
 
-- [gentle-ai: serialize cooldown state persistence](https://github.com/Gentleman-Programming/gentle-ai/pull/4083) — Go concurrency, state coordination, and regression tests.
-- [gentle-shell: validate spaced writer surfaces](https://github.com/Gentleman-Programming/gentle-shell/pull/547) — TypeScript orchestration safeguards and automated tests.
+<details>
+<summary><b>Earlier work</b></summary>
+<br/>
 
-### [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell)
+- **[TaskManagerApp](https://github.com/decode2/TaskManagerApp)**: React, TypeScript, ASP.NET Core, EF Core, JWT auth and integration tests.
+- **[PIU Games / Zombie Survival](https://github.com/decode2/Zombie-Survival)**: backend, databases, servers and game systems for a community of 20k+ active users.
 
-Core contributor to the Pi-native workspace for AI-assisted development: agent lifecycle and cancellation, persisted sessions, inter-agent queries and handoffs over Unix sockets and Windows named pipes, and model-provider integration. Published on npm as `gentle-pi`, with a native desktop version, [Gentle Shell GPUI](https://github.com/Gentleman-Programming/gentle-shell-gpui), built in Rust with GPUI.
+</details>
 
-### [Vetácora](https://vetacora.com)
+### Tech DNA
 
-Founder and solo developer. A document-intelligence product for veterinary clinics, live in production (Next.js, TypeScript, PostgreSQL): it reads lab PDFs, proposes each value with its evidence, and nothing is saved until a vet confirms it. On a golden set of 39 real lab reports across 16 report types, all 648 hand-verified values were extracted exactly (June 2026 eval).
+```
+Languages     Go · TypeScript · Rust · C# · Java · SQL
+AI tooling    Agent workflows · MCP · Claude Code · Gentle AI · Engram
+Product       Next.js · React · PostgreSQL · Tauri · GPUI · ASP.NET Core
+Reliability   Playwright · Cypress · Jest · GitHub Actions · Docker · CI/CD
+Cloud         AWS · Azure · OpenShift
+```
 
-### [Splice Shell](https://github.com/decode2/splice-shell)
+### Looking for
 
-Windows-first terminal for interactive AI CLIs. Built with Rust, Tauri, React, Windows ConPTY, and xterm.js, with native image-paste workflows and automated releases.
+International remote roles as **AI Engineer**, **Software Engineer**, **Backend/Platform Engineer** or **Developer Tooling Engineer**, with a long-term focus on software architecture.
 
-### [TaskManagerApp](https://github.com/decode2/TaskManagerApp)
+---
 
-Full-stack task management app with React, TypeScript, ASP.NET Core, Entity Framework Core, JWT authentication, calendar UI, and integration tests.
+<div align="center">
 
-### [PIU Games / Zombie Survival](https://github.com/decode2/Zombie-Survival)
+<img src="https://streak-stats.demolab.com/?user=decode2&theme=github-dark-blue&hide_border=true" height="170" alt="GitHub streak" />
 
-Full-stack multiplayer platform and open-source game systems work. Built and maintained backend databases, APIs, server infrastructure, game logic, operational tooling, and user-facing systems for a community with 20k+ active users.
+<br/><br/>
 
-## Current direction
+*Agents assist. Humans confirm. Evidence decides.*
 
-I am interested in international remote opportunities as an **AI Engineer**, **Software Engineer**, **Backend/Platform Engineer**, or **Developer Tooling Engineer**, with a long-term focus on software architecture.
-
-- Portfolio: [matiasdelhoyo.dev](https://matiasdelhoyo.dev)
-- LinkedIn: [matias-del-hoyo-b521aa184](https://www.linkedin.com/in/matias-del-hoyo-b521aa184/)
-- GitHub: [decode2](https://github.com/decode2)
+</div>
