@@ -4,7 +4,7 @@
 
 **Portfolio:** [matiasdelhoyo.dev](https://matiasdelhoyo.dev): my work, projects and CV.
 
-At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) and [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) (the `gentle-pi` package) and its desktop version [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
+At Gentleman Programming, I contribute to [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai), [gentle-shell](https://github.com/Gentleman-Programming/gentle-shell) (published as the `gentle-pi` package) and its desktop version [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui), with maintainer responsibilities across the broader Gentle AI ecosystem, including [engram](https://github.com/Gentleman-Programming/engram).
 
 My SDET background gives me a strong foundation in testability, CI/CD, observability, failure analysis, and production reliability. I apply that experience to building maintainable software and developer platforms—not only testing them.
 
