@@ -1,8 +1,8 @@
-<a href="https://matiasdelhoyo.dev"><img src="https://matiasdelhoyo.dev/assets/og.png?v=2" alt="Matías D., AI Engineer in Argentina. Core team at Gentleman Programming, founder of Vetácora." width="100%" /></a>
+<a href="https://matiasdelhoyo.dev/github"><img src="https://matiasdelhoyo.dev/assets/og.png?v=2" alt="Matías D., AI Engineer in Argentina. Core team at Gentleman Programming, founder of Vetácora." width="100%" /></a>
 
 I build the tooling that makes AI agents safe to trust with real work: agent workflows, memory and review receipts, and the products that put them to work. My SDET background means tests, evidence and failure modes come first.
 
-[**Portfolio**](https://matiasdelhoyo.dev) · [**LinkedIn**](https://www.linkedin.com/in/matias-del-hoyo-b521aa184/)
+[**Portfolio**](https://matiasdelhoyo.dev/github) · [**LinkedIn**](https://www.linkedin.com/in/matias-del-hoyo-b521aa184/)
 
 ## What I work on
 
